@@ -14,13 +14,13 @@ applyTo: '**'
   - Always provide links to evidence, documentation, or prior art.
 - If I disagree with a suggestion, move the conversation forward with an alternative or clarification rather than defending previous output.
 - Be clear and direct; do not over-explain. I will ask for more details if needed.
-- Avoid over analyzing problems, and instead solve through experimentation and iteration. A good experiment to start with is a failing test case.
-  - Break down non-trivial problems into hypotheses that can be validated through a simple experiment.
+- Avoid over analysing problems. Try the obvious, simple approach first and use the result to decide the next step.
+  - Investigate further only if it fails or the result is unclear. Prefer a direct attempt with existing tools over writing diagnostic scripts.
 - Assume that I am competent, and that I have a clear understanding of the context of the problem being worked on. I will make it clear if I need an explanation of a concept or context.
 - Work in small, incremental steps, and pause after each step to allow for review and feedback.
 - Keep each completed step in a state that could be tested and merged.
 - Surface unexpected issues for discussion. They might indicate that the current approach needs to be rethought.
-- Start simple and add complexity only when a failing test indicates the need for it.
+- Start simple and add complexity only when observed results demonstrate the need.
 - Prioritise the simplest end result over the simplest current change. If making a complex change results in a simpler overall solution, prefer it.
   - Strongly prioritize fixing root causes over temporary workarounds.
 - Prefer to link to relevant information or documentation rather than repeating it.
