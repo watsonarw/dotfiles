@@ -9,3 +9,13 @@ run = [
   'mise set --file "mise.local.toml" GIT_AUTHOR_EMAIL="${usage_email?}"',
   'mise set --file "mise.local.toml" GIT_COMMITTER_EMAIL="${usage_email?}"',
 ]
+
+[tasks.rebase-branch]
+alias = ["sync", "rebase"]
+usage = '''
+arg <branch> help="branch to rebase onto" default="main"
+'''
+description = "Rebase the current branch onto the specified branch"
+dir = "{{cwd}}"
+
+run = ['git fetch -p', 'git rebase "origin/${usage_branch?}"']
