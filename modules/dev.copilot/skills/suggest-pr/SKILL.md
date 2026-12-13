@@ -22,8 +22,8 @@ disable-model-invocation: true
 4. Find the applicable repository PR template.
    If several apply and the choice is unclear, ask which to use.
 5. Suggest a concise Markdown description based on the changes.
-   Follow the template, retaining required sections and removing all template comments, and unnecessary or inapplicable optional sections.
+   Follow the template, retaining required sections and removing unnecessary or inapplicable optional sections. Remove all template comments.
    If no template exists, use the format in [simple-summary.md](simple-summary.md).
-   Return the message in a code block without commentary.
+   Return the message in a fenced Markdown code block without commentary.
 
 Do not modify files, push changes, or create a pull request.
