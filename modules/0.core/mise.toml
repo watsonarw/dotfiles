@@ -4,3 +4,8 @@ watchexec = "latest"
 
 [settings]
 experimental = true
+self_update.auto = true
+
+[env]
+DISABLE_TELEMETRY = 1
+DO_NOT_TRACK = 1

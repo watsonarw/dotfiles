@@ -1,1 +1,0 @@
-vscode "github.copilot-chat"
