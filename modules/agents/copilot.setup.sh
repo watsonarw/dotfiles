@@ -12,7 +12,6 @@ link_copilot_customizations() {
   style bold "Linking Copilot customizations"
 
   safe_link_into_dir "${script_dir}/instructions" "${copilot_home}/instructions"
-  safe_link_into_dir "${script_dir}/skills" "${copilot_home}/skills"
 }
 
 main() {

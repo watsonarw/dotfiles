@@ -46,12 +46,13 @@ subsequent runs.
 
 Some modules scan enabled modules for specific file patterns:
 
-| Module                  | Scans for                  | Effect                                                      |
-| ----------------------- | -------------------------- | ----------------------------------------------------------- |
-| `0.brew/setup.sh`       | `*.Brewfile`               | Builds a global Brewfile and runs `brew bundle`             |
-| `0.core/mise.setup.sh`  | `mise.toml`, `*.mise.toml` | Links configs into mise's `conf.d/` and runs `mise install` |
-| `0.core/xdg.setup.sh`   | `.config/*`                | Symlinks into `~/.config/`                                  |
-| `0.core/zshrc.setup.sh` | `*.zshrc`                  | Aggregates into `~/.zshrc`                                  |
+| Module                   | Scans for                  | Effect                                                      |
+| ------------------------ | -------------------------- | ----------------------------------------------------------- |
+| `0.brew/setup.sh`        | `*.Brewfile`               | Builds a global Brewfile and runs `brew bundle`             |
+| `0.core/mise.setup.sh`   | `mise.toml`, `*.mise.toml` | Links configs into mise's `conf.d/` and runs `mise install` |
+| `0.core/xdg.setup.sh`    | `.config/*`                | Symlinks into `~/.config/`                                  |
+| `0.core/zshrc.setup.sh`  | `*.zshrc`                  | Aggregates into `~/.zshrc`                                  |
+| `agents/skills.setup.sh` | `.skills`, `*.skills`      | Installs declared agent skills into `~/.agents/skills`      |
 
 This means a module doesn't need a `setup.sh` to be useful, just drop a
 `.Brewfile`, `mise.toml`, `.zshrc`, or `.config/` directory and the aggregators
@@ -83,6 +84,7 @@ will pick it up.
 | --------------------------- | ------------------------------------------------------------------------ |
 | `setup.sh` / `*.setup.sh`   | Executable setup scripts (run in order)                                  |
 | `.Brewfile` / `*.Brewfile`  | [Homebrew] dependencies (picked up by `0.brew`)                          |
+| `.skills` / `*.skills`      | Agent skills (picked up by `agents/skills.setup.sh`)                     |
 | `mise.toml` / `*.mise.toml` | [mise] tool versions and tasks (picked up by `0.core`)                   |
 | `.zshrc` / `*.zshrc`        | Shell config sourced into `~/.zshrc` (picked up by `0.core`)             |
 | `.config/*/`                | XDG config directories symlinked to `~/.config/` (picked up by `0.core`) |
