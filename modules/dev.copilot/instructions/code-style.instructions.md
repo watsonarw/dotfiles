@@ -7,14 +7,18 @@ applyTo: '**'
 - Write code that follows the CUPID Principles: Composable, Unix philosophy-aligned, Predictable, Idiomatic, and Domain-based.
 - KISS: the simplest solution is the best solution.
   - A small, targeted solution is better than a large, complex one.
-  - Avoid excessive "belt and braces",
+  - Avoid "belt and braces": don't re-check what types or boundaries already guarantee, or handle cases nothing has shown can happen.
   - Leverage the type system and language features to enforce correctness rather than re-checking everything everywhere.
   - The best place to validate data is at the contract or external boundary.
+- YAGNI: build for the current, demonstrated need only. Your code is not the final product, it will evolve as requirements change.
+  - Build what you need so it's easy to change, replace, or remove.
+  - Defer decisions the current need doesn't force; make the ones it does force cheap to reverse.
 - Do not re-invent the wheel.
   - Reach for established, popular libraries for standard problems instead of re-implementing them..
-  - If no appropriate library exists, write a small, focused, tested, utility function in a common location even if it's not yet used elsewhere.
+  - If no appropriate library exists, write a small, focused, tested function.
 - Write clean code that is easy to read, understand, and maintain.
   - Avoid clever or complex solutions when a simpler one will suffice.
+  - Extract well-named functions when it improves readability, not for anticipated reuse.
   - Names should reveal intent.
   - If a name needs a comment to explain it, rename it.
   - Comments should only be used to explain _why_, not what.
