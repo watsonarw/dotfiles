@@ -62,6 +62,7 @@ will pick it up.
 | Prefix       | Purpose                                   | Examples                                 |
 | ------------ | ----------------------------------------- | ---------------------------------------- |
 | `0.*`        | Core infrastructure (must run first)      | `0.brew`, `0.core`                       |
+| `agents`     | Agent instructions, skills, CLIs          | `agents`                                 |
 | `dev`        | Base development tools (VSCode, settings) | `dev`                                    |
 | `dev.*`      | Opt-in dev toolchains/languages           | `dev.docker`, `dev.react`, `dev.deno`    |
 | `software.*` | Standalone GUI applications               | `software.1password`, `software.firefox` |
