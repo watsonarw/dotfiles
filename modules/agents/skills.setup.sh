@@ -26,6 +26,7 @@ install_skills_from_file() {
     skills add \
       "${source}" \
       --skill "${skill_names[@]}" \
+      --global \
       --audit \
       --quiet \
       --yes \
