@@ -8,7 +8,7 @@ disable-model-invocation: true
    If nothing is staged, state so and stop.
 2. Use the session context to explain the intent behind staged changes.
    Treat the index as authoritative; exclude unstaged work and unsupported claims.
-3. Check `git log -10 --format='%B---'` for repository message conventions, if history exists.
+3. Check `git log -10 --format='%B---' --no-merges` for repository message conventions, if history exists.
 4. Suggest one concise, imperative subject matching the format and style of previous commit messages including punctuation and capitalization.
    Describe the impact of the changes instead of restating the diff.
    Add a short body only when needed to explain why.
